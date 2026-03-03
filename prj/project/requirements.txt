@@ -1,0 +1,23 @@
+# Flask web framework
+Flask==3.0.0
+
+# Computer vision and image processing
+opencv-python==4.8.1.78
+opencv-contrib-python==4.8.1.78
+
+# Deep learning for emotion detection
+deepface==0.0.79
+tensorflow==2.15.0
+
+# Face detection backend for DeepFace
+mtcnn==0.1.1
+
+# Supabase client for database
+supabase==2.3.0
+
+# Image processing
+Pillow==10.1.0
+numpy==1.24.3
+
+# Web server
+gunicorn==21.2.0
